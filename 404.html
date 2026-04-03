@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Page Not Found | IS Audit</title>
+  <script>
+    (function(){ var t=localStorage.getItem('isa_theme'); document.documentElement.setAttribute('data-theme', t==='light'?'light':'dark'); })();
+  </script>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;}
+    [data-theme="dark"]  { --bg:#0d1117; --surface:#141a25; --th:#e6edf3; --tm:#7d8590; --tp:#c9d1d9; --border:#21262d; --accent:#049FD1; --accent2:rgba(4,159,209,.12); --err:#e84040; --err2:rgba(232,64,64,.12); }
+    [data-theme="light"] { --bg:#f6f8fa; --surface:#ffffff; --th:#1a1f2e; --tm:#57606a; --tp:#24292f; --border:#d0d7de; --accent:#049FD1; --accent2:rgba(4,159,209,.1); --err:#cf222e; --err2:rgba(207,34,46,.1); }
+    body { font-family: system-ui,-apple-system,'Segoe UI',sans-serif; background:var(--bg); color:var(--tp); min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:48px 40px; max-width:480px; width:100%; text-align:center; }
+    .code { font-size:6rem; font-weight:800; color:var(--accent); line-height:1; margin-bottom:8px; font-variant-numeric:tabular-nums; }
+    .title { font-size:1.5rem; font-weight:700; color:var(--th); margin-bottom:12px; }
+    .sub { font-size:0.97rem; color:var(--tm); line-height:1.7; margin-bottom:32px; }
+    .btn { display:inline-flex; align-items:center; gap:8px; padding:13px 28px; background:var(--accent); color:#fff; border:none; border-radius:10px; font-size:1rem; font-weight:700; cursor:pointer; text-decoration:none; font-family:inherit; transition:opacity .15s; }
+    .btn:hover { opacity:.88; }
+    .btn-outline { background:none; border:1.5px solid var(--border); color:var(--tm); margin-left:10px; }
+    .btn-outline:hover { border-color:var(--accent); color:var(--accent); opacity:1; }
+    .icon { margin-bottom:24px; }
+    @media(max-width:480px){ .card{padding:36px 24px;} .code{font-size:5rem;} .btn,.btn-outline{width:100%;justify-content:center;margin:5px 0;} }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">
+      <svg width="64" height="64" fill="none" stroke="var(--accent)" stroke-width="1.5" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="M21 21l-4.35-4.35M11 8v3M11 14h.01"/>
+      </svg>
+    </div>
+    <div class="code">404</div>
+    <div class="title">Page not found</div>
+    <div class="sub">
+      The page you're looking for doesn't exist or has been moved.<br>
+      Let's get you back to your studies.
+    </div>
+    <div>
+      <a href="/" class="btn">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        Go to Homepage
+      </a>
+      <a href="javascript:history.back()" class="btn btn-outline">← Go back</a>
+    </div>
+    <p style="margin-top:32px;font-size:0.78rem;color:var(--tm);">IS Audit Academy &nbsp;·&nbsp; CISA® is a registered trademark of ISACA</p>
+  </div>
+</body>
+</html>
